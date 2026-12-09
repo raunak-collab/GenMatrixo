@@ -61,6 +61,10 @@ function App() {
               <span className="eyebrow">
                 Enterprise product development studio
               </span>
+              <span className="company-established">
+                <span className="established-dot" />
+                Registered in 2025
+              </span>
               <h1>
                 We turn bold ideas into <em>powerful digital products.</em>
               </h1>
@@ -101,9 +105,8 @@ function App() {
               <h3>Built for what's next.</h3>
               <div className="metric-grid">
                 {[
-                  ["50+", "Projects delivered"],
+                  ["90+", "Projects delivered"],
                   ["20+", "Businesses served"],
-                  ["4+", "Years experience"],
                   ["95%", "Client satisfaction"],
                 ].map(([n, t]) => (
                   <div className="metric" key={t}>
@@ -152,9 +155,8 @@ function App() {
         <section className="stats">
           <div className="container stats-grid">
             {[
-              ["50+", "Projects delivered"],
+              ["90+", "Projects delivered"],
               ["20+", "Businesses served"],
-              ["4+", "Years experience"],
               ["95%", "Client satisfaction"],
             ].map(([n, t]) => (
               <Reveal key={t}>
@@ -529,6 +531,10 @@ function App() {
               Engineering high-performance web apps, mobile solutions and custom
               SaaS platforms built to scale.
             </p>
+            <p className="company-registration">
+              <span>Registered in 2025</span>
+              <span>Jaipur, India</span>
+            </p>
           </div>
           <div>
             <b>Explore</b>
@@ -543,13 +549,6 @@ function App() {
               info.genmatrixo@gmail.com
             </a>
             <a href="tel:+918824584530">+91 88245 84530</a>
-            <a
-              href="https://www.genmatrixo.com"
-              target="_blank"
-              rel="noreferrer"
-            >
-              www.genmatrixo.com ↗
-            </a>
           </div>
         </div>
         <div className="container copyright">
